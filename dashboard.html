@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+
+<aside class="w-64 bg-indigo-600 text-white p-6 space-y-4">
+    <h2 class="text-2xl font-bold">Smart Campus</h2>
+
+    <button onclick="showSection('dashboard')" class="block w-full text-left">Dashboard</button>
+    <button onclick="showSection('timetable')" class="block w-full text-left">Timetable</button>
+    <button onclick="showSection('attendance')" class="block w-full text-left">Attendance</button>
+    <button onclick="showSection('study')" class="block w-full text-left">Study Planner</button>
+    <button onclick="logout()" class="block w-full text-left text-red-300">Logout</button>
+</aside>
+
+<main class="flex-1 p-8">
+
+    <div id="dashboard">
+        <h1 class="text-3xl font-bold mb-4">Dashboard</h1>
+        <p id="welcome"></p>
+    </div>
+
+    <div id="timetable" class="hidden">
+        <h2 class="text-2xl font-bold mb-4">Timetable</h2>
+        <input id="subject" placeholder="Subject" class="border p-2">
+        <input id="time" placeholder="Time" class="border p-2">
+        <button onclick="addClass()" class="bg-indigo-600 text-white px-4 py-2">Add</button>
+        <ul id="timetableList" class="mt-4"></ul>
+    </div>
+
+    <div id="attendance" class="hidden">
+        <h2 class="text-2xl font-bold mb-4">Attendance</h2>
+        <button onclick="markPresent()" class="bg-green-600 text-white px-4 py-2">Present</button>
+        <button onclick="markAbsent()" class="bg-red-600 text-white px-4 py-2">Absent</button>
+        <p class="mt-4">Attendance: <span id="attPercent"></span>%</p>
+        <canvas id="attChart"></canvas>
+    </div>
+
+    <div id="study" class="hidden">
+        <h2 class="text-2xl font-bold mb-4">Study Planner</h2>
+        <input id="studyHours" type="number" placeholder="Daily Hours" class="border p-2">
+        <button onclick="generatePlan()" class="bg-indigo-600 text-white px-4 py-2">Generate Plan</button>
+        <p id="studyPlan" class="mt-4"></p>
+    </div>
+
+</main>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/timetable.js"></script>
+<script src="js/attendance.js"></script>
+<script src="js/studyPlanner.js"></script>
+
+</body>
+</html>
+

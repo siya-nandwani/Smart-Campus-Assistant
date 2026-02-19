@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Smart Campus</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+<div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+    <h2 class="text-3xl font-bold text-center mb-6 text-indigo-600">Login</h2>
+
+    <form id="loginForm" class="space-y-4">
+        <input type="text" id="studentId" placeholder="Student ID" required
+               class="w-full border p-3 rounded">
+
+        <input type="password" id="password" placeholder="Password" required
+               class="w-full border p-3 rounded">
+
+        <button class="w-full bg-indigo-600 text-white p-3 rounded hover:bg-indigo-700">
+            Login
+        </button>
+    </form>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
