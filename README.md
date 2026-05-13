@@ -1,0 +1,1 @@
+Developed a Smart Campus Assistant web application using HTML, CSS, JavaScript, and backend technologies to provide students with easy access to schedules, notices, faculty details, and campus services through a centralized platform.
